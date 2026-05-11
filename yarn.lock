@@ -1082,65 +1082,65 @@
     "@cloudbase/adapter-interface" "^0.7.0"
     web-streams-polyfill "^4.0.0"
 
-"@cloudbase/ai@2.28.3":
-  version "2.28.3"
-  resolved "https://registry.yarnpkg.com/@cloudbase/ai/-/ai-2.28.3.tgz#50de6fe06e34823e3f777a6b24bdc1f317297e44"
-  integrity sha512-bxQwJX6obwV+HCB+VJM5fLN4j0x0DytYPcov0Mf7/JIXJswPeVEv+rZ6Yy/x4YKANtwI3EiNmZ4WI3TJBwAzYQ==
+"@cloudbase/ai@2.28.5":
+  version "2.28.5"
+  resolved "https://registry.yarnpkg.com/@cloudbase/ai/-/ai-2.28.5.tgz#525bc6a9d35ac4f56f5a09945a1cd5f9150ab447"
+  integrity sha512-Q/pzIDUXaNMjVYH/WtH3vpRTmisyJmJ6RxXOtI8Nwfs7rydwozjKAVsTN+oBcSeE0FOE/Zoq32g2QitLzaDGHg==
   dependencies:
-    "@cloudbase/types" "2.28.3"
-    "@cloudbase/utilities" "2.28.3"
+    "@cloudbase/types" "2.28.5"
+    "@cloudbase/utilities" "2.28.5"
     "@mattiasbuelens/web-streams-adapter" "^0.1.0"
     text-encoding-shim "^1.0.5"
     web-streams-polyfill "^4.0.0"
 
-"@cloudbase/analytics@2.28.3":
-  version "2.28.3"
-  resolved "https://registry.yarnpkg.com/@cloudbase/analytics/-/analytics-2.28.3.tgz#26bea477c86203dda665b75bd2e9b39e742e2afa"
-  integrity sha512-yKG8ZJx7eogLh3I8ii5NIId19yqRlpI6mtRSCELy4X25V4d/GcIsDuE3UFsgvtVFqqTYe7uPvXwXYR5W+8szeQ==
+"@cloudbase/analytics@2.28.5":
+  version "2.28.5"
+  resolved "https://registry.yarnpkg.com/@cloudbase/analytics/-/analytics-2.28.5.tgz#9c60485d328421ddc7c25ea8b6ca1db84e9babe8"
+  integrity sha512-WiqSk83RvVIChnOWNr9hAPNIEJx62/Wy+56zYo2LXPnByLuzp7EHdLozg7HDBPKpVs5NWdjwUfU6zhqnC+o2Ow==
   dependencies:
-    "@cloudbase/types" "2.28.3"
-    "@cloudbase/utilities" "2.28.3"
+    "@cloudbase/types" "2.28.5"
+    "@cloudbase/utilities" "2.28.5"
 
-"@cloudbase/apis@2.28.3":
-  version "2.28.3"
-  resolved "https://registry.yarnpkg.com/@cloudbase/apis/-/apis-2.28.3.tgz#02c5335c5743f48fc6caac84ac526b0ccefee088"
-  integrity sha512-cQR3utbqXmsnsV5ZO6VI72wNgbgP61blQ33XR91ZUWu6Gp0Amdpyrhd5zKGGXEmqOXduRcRjKIfKEAe/NMKBqg==
+"@cloudbase/apis@2.28.5":
+  version "2.28.5"
+  resolved "https://registry.yarnpkg.com/@cloudbase/apis/-/apis-2.28.5.tgz#9aa63c42a61689d7d6c2d408b61c7177dba56fa8"
+  integrity sha512-J7O3GDuIdugUE6xLZz1wrJcgw7jr/beeKXWoeSjbvYGmgHvGO2V5dLSY0HE6+m1rKz2FVSg4WZ2zEmUA9q7Uqg==
   dependencies:
-    "@cloudbase/types" "2.28.3"
-    "@cloudbase/utilities" "2.28.3"
+    "@cloudbase/types" "2.28.5"
+    "@cloudbase/utilities" "2.28.5"
 
-"@cloudbase/app@2.28.3":
-  version "2.28.3"
-  resolved "https://registry.yarnpkg.com/@cloudbase/app/-/app-2.28.3.tgz#2ca477e44f84090c66236e06c8307758bbbfff07"
-  integrity sha512-XLrAbHJ19NkrRXumaM6qvpWeaJXlo70EXU6BpIsWZ8IRgbNfRSztj+K6p9bNxItUi1lcQheGTo9xkiTyqr/rOw==
+"@cloudbase/app@2.28.5":
+  version "2.28.5"
+  resolved "https://registry.yarnpkg.com/@cloudbase/app/-/app-2.28.5.tgz#cdadd7954fd941eeebaf448147ee4c679867c7ce"
+  integrity sha512-rcBDQrJb+0KH1Q9yn2SDjjFyt+kVr77a7DvFd5d3Fl1Rsjd61SRt0/PTKxbHLAGaWq30yQ5hQ/9wGdu9MtajrQ==
   dependencies:
     "@cloudbase/adapter-interface" "^0.7.1"
     "@cloudbase/adapter-wx_mp" "^1.3.1"
-    "@cloudbase/types" "2.28.3"
-    "@cloudbase/utilities" "2.28.3"
+    "@cloudbase/types" "2.28.5"
+    "@cloudbase/utilities" "2.28.5"
 
-"@cloudbase/auth@2.28.3":
-  version "2.28.3"
-  resolved "https://registry.yarnpkg.com/@cloudbase/auth/-/auth-2.28.3.tgz#6350f028c243dfbdbb8b84711aa93654f2c36b22"
-  integrity sha512-Ycddxi8lyrwCKd2yugtmInlDM1iqmZybFK2/thyrAIFCNbwmQ998vXt3PGO4cP7WWzFi/sa2+SAhYYLtoUjK5A==
+"@cloudbase/auth@2.28.5":
+  version "2.28.5"
+  resolved "https://registry.yarnpkg.com/@cloudbase/auth/-/auth-2.28.5.tgz#8aedfaa4ef4a25ab3f614f85757751f71a9be815"
+  integrity sha512-S474Pc6NfC+pV2BHOdO2klLpCxQzoQg8L6MqIcHO/RifnWOY2g5f1hyeKMgEQTOZlybAi2vKWpfwqdMpacwnyg==
   dependencies:
     "@cloudbase/adapter-wx_mp" "^1.3.1"
-    "@cloudbase/oauth" "2.28.3"
-    "@cloudbase/utilities" "2.28.3"
+    "@cloudbase/oauth" "2.28.5"
+    "@cloudbase/utilities" "2.28.5"
 
 "@cloudbase/cli@^3.3.0":
   version "3.3.0"
   resolved "https://registry.yarnpkg.com/@cloudbase/cli/-/cli-3.3.0.tgz#ac1348e7e4e1070f80f1d249104093f0a5c6da67"
   integrity sha512-ZZ+NWcgiSDU04yRwH5J2gaQ60lKObcdass7wvb8ylcGj26kuFYoBC9ni0Sp6/qJ8fBiU072nBu6Osa3MH+vqWA==
 
-"@cloudbase/cloudrun@2.28.3":
-  version "2.28.3"
-  resolved "https://registry.yarnpkg.com/@cloudbase/cloudrun/-/cloudrun-2.28.3.tgz#4597fc8da9106b9707257fd0143704c662ca5f64"
-  integrity sha512-NWdEFiUOJTS+rRIbFULCLL8eGWvJJ+04HhgjPH5RZwgj/0CEHKIzXWZpeWsAa3xG66Ce9hg8XdleGcrbLgmU6w==
+"@cloudbase/cloudrun@2.28.5":
+  version "2.28.5"
+  resolved "https://registry.yarnpkg.com/@cloudbase/cloudrun/-/cloudrun-2.28.5.tgz#5f610a94292eb8ecbd6130da972e433b57023cbe"
+  integrity sha512-S+ZtBHSjZsyHYZzKLKsV0dis01pqqvPlRYsqGfZ5ZXzrcR61xXkuadOBPigxk3+BWLIQ/RXt+zFvS6hqbcjEtg==
   dependencies:
     "@cloudbase/adapter-interface" "^0.7.1"
-    "@cloudbase/types" "2.28.3"
-    "@cloudbase/utilities" "2.28.3"
+    "@cloudbase/types" "2.28.5"
+    "@cloudbase/utilities" "2.28.5"
 
 "@cloudbase/database@0.12.1":
   version "0.12.1"
@@ -1149,77 +1149,77 @@
   dependencies:
     bson "^7.1.1"
 
-"@cloudbase/functions@2.28.3":
-  version "2.28.3"
-  resolved "https://registry.yarnpkg.com/@cloudbase/functions/-/functions-2.28.3.tgz#d5e18fc562d47d6786e63123bbd43bde46d13470"
-  integrity sha512-9KG7i39MD+s7Td1G91izEkr+Uj/3H1+umn2nSiZMbSIQH+sOPZ+Cu9ILMpzMEQyUj5e5guGwYhveTEUAawXCgw==
+"@cloudbase/functions@2.28.5":
+  version "2.28.5"
+  resolved "https://registry.yarnpkg.com/@cloudbase/functions/-/functions-2.28.5.tgz#4fa3d383040126ae49912a173f2bb0f78e6eec33"
+  integrity sha512-dhX+sLcNmgdjRbb5nZaTE0iirqcQOhJBBSqEiqk8t6Tm7Owoj2ld6ZtgN4ekPWnpaYDfeG2ZJIL92HcRxHYrLg==
   dependencies:
     "@cloudbase/adapter-interface" "^0.7.1"
-    "@cloudbase/cloudrun" "2.28.3"
-    "@cloudbase/types" "2.28.3"
-    "@cloudbase/utilities" "2.28.3"
+    "@cloudbase/cloudrun" "2.28.5"
+    "@cloudbase/types" "2.28.5"
+    "@cloudbase/utilities" "2.28.5"
 
 "@cloudbase/js-sdk@^2.28.3":
-  version "2.28.3"
-  resolved "https://registry.yarnpkg.com/@cloudbase/js-sdk/-/js-sdk-2.28.3.tgz#eb4ec7772dd561d52cc859ccde119766fef90083"
-  integrity sha512-h+LMvH6i9DLF9dcYN8oUmNahNqmFeqcH2yVUwM0K1mWOByHdOCo7Y/Kp/PIb927nR2Ipy2lrMnST32EOD1gDKw==
+  version "2.28.5"
+  resolved "https://registry.yarnpkg.com/@cloudbase/js-sdk/-/js-sdk-2.28.5.tgz#5110c91b205ad20c186df2da7f1622cbec8ec12c"
+  integrity sha512-igSY2LFVqgwyBMMyaKD7OvDl89XMqB8QWDY8bMIaNIs5bjkB7maWztFQ1/ZV/LhKP8JhFCo0iR2115zKEj8dKA==
   dependencies:
     "@cloudbase/adapter-interface" "^0.7.1"
-    "@cloudbase/ai" "2.28.3"
-    "@cloudbase/analytics" "2.28.3"
-    "@cloudbase/apis" "2.28.3"
-    "@cloudbase/app" "2.28.3"
-    "@cloudbase/auth" "2.28.3"
-    "@cloudbase/cloudrun" "2.28.3"
+    "@cloudbase/ai" "2.28.5"
+    "@cloudbase/analytics" "2.28.5"
+    "@cloudbase/apis" "2.28.5"
+    "@cloudbase/app" "2.28.5"
+    "@cloudbase/auth" "2.28.5"
+    "@cloudbase/cloudrun" "2.28.5"
     "@cloudbase/database" "0.12.1"
-    "@cloudbase/functions" "2.28.3"
-    "@cloudbase/model" "2.28.3"
-    "@cloudbase/mysql" "2.28.3"
-    "@cloudbase/realtime" "2.28.3"
-    "@cloudbase/storage" "2.28.3"
-    "@cloudbase/types" "2.28.3"
-    "@cloudbase/utilities" "2.28.3"
+    "@cloudbase/functions" "2.28.5"
+    "@cloudbase/model" "2.28.5"
+    "@cloudbase/mysql" "2.28.5"
+    "@cloudbase/realtime" "2.28.5"
+    "@cloudbase/storage" "2.28.5"
+    "@cloudbase/types" "2.28.5"
+    "@cloudbase/utilities" "2.28.5"
 
-"@cloudbase/model@2.28.3":
-  version "2.28.3"
-  resolved "https://registry.yarnpkg.com/@cloudbase/model/-/model-2.28.3.tgz#696262671a4cb8838aa360e2634c2fa9e3cfaab6"
-  integrity sha512-fDGCNkKpwfgMguT4aObFjFJioqpW+D3NZUUypRG6TyPBt+dG2tYnUAWDbcwknym3Php/affl+Ie6COyDe1csYA==
+"@cloudbase/model@2.28.5":
+  version "2.28.5"
+  resolved "https://registry.yarnpkg.com/@cloudbase/model/-/model-2.28.5.tgz#2f3eb88662f159cc17d981ec635b58abd8075171"
+  integrity sha512-KQSbxzNgAVmDTKzX2cooL4oeFXDQscfmHqDMzxTT7FfUtVGOdqj9oXNAyR8ER06+uZ5/lmnFrheWnhEPWRUArg==
   dependencies:
-    "@cloudbase/types" "2.28.3"
-    "@cloudbase/utilities" "2.28.3"
+    "@cloudbase/types" "2.28.5"
+    "@cloudbase/utilities" "2.28.5"
     "@cloudbase/wx-cloud-client-sdk" "^1.8.8"
 
-"@cloudbase/mysql@2.28.3":
-  version "2.28.3"
-  resolved "https://registry.yarnpkg.com/@cloudbase/mysql/-/mysql-2.28.3.tgz#302276284f5caec23ffe0a9213843c14b0ecaca2"
-  integrity sha512-L57dG+NgS+d4UHa1fjYoaZOpe+cJMzX26s5oCdOc5JX8XW4Glv2Abxfxd5qsSghmv1SfAb4jMA/rZ4rjjd37zQ==
+"@cloudbase/mysql@2.28.5":
+  version "2.28.5"
+  resolved "https://registry.yarnpkg.com/@cloudbase/mysql/-/mysql-2.28.5.tgz#d3154fb6e8e7cd69774df89f6f222ba79bf7ff71"
+  integrity sha512-IM4DywpU0ojF/z3+G4/SKAUaiYJzy9BtJc6Znha/S60a2SiArzXXtUoBVtzQyTciD9NxrpXSJ0q3/sIsYSjMAg==
   dependencies:
     "@cloudbase/types" "2.20.3"
     "@cloudbase/utilities" "2.20.3"
     "@cloudbase/wx-cloud-client-sdk" "1.8.6-beta.1"
 
-"@cloudbase/oauth@2.28.3":
-  version "2.28.3"
-  resolved "https://registry.yarnpkg.com/@cloudbase/oauth/-/oauth-2.28.3.tgz#cd745a25cadd8ec67291d164dc54c082be46da9d"
-  integrity sha512-6Pzohp/POHoAh+t4g6HHcAwjemkBcfD4U+RXtUh1kXrzKi4kieaj5K1kJxJ9bDC9iW6rjyyNimP3iX+Z1eJZZQ==
+"@cloudbase/oauth@2.28.5":
+  version "2.28.5"
+  resolved "https://registry.yarnpkg.com/@cloudbase/oauth/-/oauth-2.28.5.tgz#69d8fcbaf77e33f31d349bdd4a304fb752823bc8"
+  integrity sha512-cUYzMYJTZ4n/w9xt6xZhi3K2IBFOaeUSRaq2W7+ZO/UYs5DWo7NOwgFnPfj6GCMNVKZ9o9bUzpPOnkTj0P55yw==
   dependencies:
-    "@cloudbase/utilities" "2.28.3"
+    "@cloudbase/utilities" "2.28.5"
 
-"@cloudbase/realtime@2.28.3":
-  version "2.28.3"
-  resolved "https://registry.yarnpkg.com/@cloudbase/realtime/-/realtime-2.28.3.tgz#b8694c93268949e9181fdae430c2991a8d218676"
-  integrity sha512-qynOdqV8vHTlZ6tnc/Q/SRh0wUZdAB/9+xtah9WrKbSf7k7CnACy+wNfg99+VqNVfdhayx8h2TUPcs38AYBXLQ==
+"@cloudbase/realtime@2.28.5":
+  version "2.28.5"
+  resolved "https://registry.yarnpkg.com/@cloudbase/realtime/-/realtime-2.28.5.tgz#9aaa13e99073f6d561e6f80f9bde6ee3aa925636"
+  integrity sha512-K2Tzp2UTwDm95JuaO5HCo+iNXIHH22PFKcPHuooct/Wuxt8xxUnoB9XQUjApnD0X0Bt4uzckJvsnLODmoGx6nQ==
   dependencies:
-    "@cloudbase/types" "2.28.3"
+    "@cloudbase/types" "2.28.5"
     lodash "^4.17.21"
 
-"@cloudbase/storage@2.28.3":
-  version "2.28.3"
-  resolved "https://registry.yarnpkg.com/@cloudbase/storage/-/storage-2.28.3.tgz#63791c28e1c615c6b9283e3a5c16ee7b3d35f1a2"
-  integrity sha512-zu3433XrLbDbnbrRmYFAnRdIkCMD0KgX4u89DV66BmiNpukurUlQ6UcDD5T5iQ9riYChKcX0CuLpV1nJuR2ebQ==
+"@cloudbase/storage@2.28.5":
+  version "2.28.5"
+  resolved "https://registry.yarnpkg.com/@cloudbase/storage/-/storage-2.28.5.tgz#c7bc85449a49b4806adf3011b63e523e325cfb96"
+  integrity sha512-8lj07SEE8dsCj7YMtIB5287kfVVWS/27LUk7elugy/kvZrdUu5BNpljFaZlKhgWYlP2TJJ3kmUQ3Y+Bc3Jf4lg==
   dependencies:
-    "@cloudbase/types" "2.28.3"
-    "@cloudbase/utilities" "2.28.3"
+    "@cloudbase/types" "2.28.5"
+    "@cloudbase/utilities" "2.28.5"
 
 "@cloudbase/types@2.20.3":
   version "2.20.3"
@@ -1228,10 +1228,10 @@
   dependencies:
     "@cloudbase/adapter-interface" "^0.7.1"
 
-"@cloudbase/types@2.28.3":
-  version "2.28.3"
-  resolved "https://registry.yarnpkg.com/@cloudbase/types/-/types-2.28.3.tgz#1d02a697ba4a50af12bb9c01890799346ed5781b"
-  integrity sha512-MS8F5/b6gCeiBZ9HmrUj7VAi6RXNo5CtJLaAOQn4t0ewH2y+4hUzujI9FWgHUhkb5rdJ8A1mBkxlgAFm62VHJA==
+"@cloudbase/types@2.28.5":
+  version "2.28.5"
+  resolved "https://registry.yarnpkg.com/@cloudbase/types/-/types-2.28.5.tgz#e0adc36f7be210de8636f903dc5a614d43a679ba"
+  integrity sha512-7yIdZseEoYJhAp7Z2T/hz8tyTsd2GGtbUIuNASvS2rQhX9M7b+rvpDxU6aA3wKkLGbZBlPRyQQCzhtDHSWaBCQ==
   dependencies:
     "@cloudbase/adapter-interface" "^0.7.1"
 
@@ -1244,13 +1244,13 @@
     "@cloudbase/types" "2.20.3"
     jwt-decode "^3.1.2"
 
-"@cloudbase/utilities@2.28.3":
-  version "2.28.3"
-  resolved "https://registry.yarnpkg.com/@cloudbase/utilities/-/utilities-2.28.3.tgz#e6c5ef915798526b17fc4f4ee976ff71b92bb948"
-  integrity sha512-gqLFIWHHvDWC9BVB12LnqxHLAFiBCBXSIp50Efc8LoGLZUMkfz9Ta52rMjZ/b6SPBFBT7IC3nv/Fzi4E/cI46w==
+"@cloudbase/utilities@2.28.5":
+  version "2.28.5"
+  resolved "https://registry.yarnpkg.com/@cloudbase/utilities/-/utilities-2.28.5.tgz#868b5e182df056f38de51fc4e4199958324db04a"
+  integrity sha512-QrLcADQeDQ351362rVxJloPex7h7zIhScoohkqp2c/dAKUUn1mh2x1qSoht+u2qybQt98wfuOxMqJpmEcl5F3Q==
   dependencies:
     "@cloudbase/adapter-interface" "^0.7.1"
-    "@cloudbase/types" "2.28.3"
+    "@cloudbase/types" "2.28.5"
     jwt-decode "^3.1.2"
 
 "@cloudbase/wx-cloud-client-sdk@1.8.6-beta.1":
