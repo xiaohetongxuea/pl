@@ -1129,9 +1129,9 @@
     "@cloudbase/utilities" "2.28.3"
 
 "@cloudbase/cli@^3.3.0":
-  version "3.3.0"
-  resolved "https://registry.yarnpkg.com/@cloudbase/cli/-/cli-3.3.0.tgz#ac1348e7e4e1070f80f1d249104093f0a5c6da67"
-  integrity sha512-ZZ+NWcgiSDU04yRwH5J2gaQ60lKObcdass7wvb8ylcGj26kuFYoBC9ni0Sp6/qJ8fBiU072nBu6Osa3MH+vqWA==
+  version "3.3.2"
+  resolved "https://registry.yarnpkg.com/@cloudbase/cli/-/cli-3.3.2.tgz#9997c7d1a48d116e4a7e081d3177c0b49d293084"
+  integrity sha512-m4kFCiGim4ZvxuUfOWSOWq3iCevaPVXrTTmwGhhiHJQ40cYECj+dv3eWa5U8ba+guPa/tptQTe7JhgcwvTYjcw==
 
 "@cloudbase/cloudrun@2.28.3":
   version "2.28.3"
